@@ -1,0 +1,12 @@
+
+mission_id,title,description,skills,difficulty,estimated_hours
+M001,Python Fundamentals,Learn Python syntax functions loops data structures and object oriented programming,python;programming;fundamentals,Beginner,10
+M002,Advanced Python,Practice decorators generators exception handling and advanced Python programming,python;programming;advanced,Intermediate,12
+M003,DSA Foundations,Learn arrays linked lists stacks queues searching and sorting algorithms,dsa;algorithms;problem-solving,Beginner,15
+M004,Advanced DSA,Practice trees graphs dynamic programming and complex algorithmic problems,dsa;algorithms;advanced,Advanced,20
+M005,SQL and Database Fundamentals,Learn SQL queries joins aggregation indexing and relational database concepts,sql;database;backend,Beginner,12
+M006,Machine Learning Foundations,Study supervised learning regression classification clustering and model evaluation,machine_learning;ml;data_science,Beginner,18
+M007,Deep Learning and Neural Networks,Explore neural networks backpropagation CNNs and deep learning architectures,machine_learning;deep_learning;ml,Advanced,20
+M008,Full Stack Web Development,Build web applications using frontend technologies REST APIs and backend development,web_development;frontend;backend;api,Intermediate,20
+M009,Python for Machine Learning,Apply Python NumPy Pandas and Scikit-learn to practical machine learning problems,python;machine_learning;ml;data_science,Intermediate,15
+M010,Database Design and Optimization,Understand database normalization query optimization indexing and schema design,sql;database;optimization,Intermediate,14
